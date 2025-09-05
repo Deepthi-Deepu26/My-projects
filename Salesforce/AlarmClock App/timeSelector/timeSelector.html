@@ -1,0 +1,32 @@
+<template>
+    <lightning-card title="Set Alarm Time" icon-name="utility:clock">
+        <div class="slds-p-around_medium">
+            <lightning-combobox 
+                name="hours"
+                label="Hour"
+                value={selectedHour}
+                placeholder="Select Hour"
+                options={hourOptions}
+                onchange={handleHourChange}>
+            </lightning-combobox>
+
+            <lightning-combobox 
+                name="minutes"
+                label="Minute"
+                value={selectedMinute}
+                placeholder="Select Minute"
+                options={minuteOptions}
+                onchange={handleMinuteChange}>
+            </lightning-combobox>
+
+            <lightning-combobox 
+                name="ampm"
+                label="AM/PM"
+                value={selectedAmpm}
+                placeholder="Select AM/PM"
+                options={ampmOptions}
+                onchange={handleAmpmChange}>
+            </lightning-combobox>
+        </div>
+    </lightning-card>
+</template>

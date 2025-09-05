@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Alarm Clock App" icon-name="utility:alarm_clock">
+        <div class="slds-p-around_medium">
+            
+            <!-- Real-time clock -->
+            <c-clock-display></c-clock-display>
+
+            <!-- Alarm time selector -->
+            <c-time-selector ontimechange={handleTimeChange}></c-time-selector>
+
+            <!-- Show selected alarm -->
+            <p if:true={alarmTime}>
+                ⏰ Alarm set for: <strong>{alarmTime}</strong>
+            </p>
+        </div>
+    </lightning-card>
+</template>
