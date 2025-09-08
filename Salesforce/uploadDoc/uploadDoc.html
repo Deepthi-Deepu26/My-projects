@@ -1,0 +1,11 @@
+<template>
+    <lightning-card title="Upload Supporting Document">
+        <div class="slds-m-around_medium">
+            <input type="file" accept=".pdf" onchange={handleFileChange}/>
+            <lightning-button label="Upload" onclick={uploadFile} class="slds-m-top_small"></lightning-button>
+        </div>
+        <template if:true={message}>
+            <p class={messageClass}>{message}</p>
+        </template>
+    </lightning-card>
+</template>
